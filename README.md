@@ -93,7 +93,7 @@ Also presented as *People-First Software Engineering: 10x Your Team's Delivery w
 
 > Writing code is only a small part of modern software development. In this talk, we will explore how an AI-First approach redefines the entire SDLC for Java applications, showing how developers can leverage AI at every stage of the process to increase productivity, quality, and delivery capabilities without compromising critical thinking or sound engineering practices.
 
-Previously presented at JCON (at IBM TechXchange, Atlanta), Brasil JUG (Recife), and PeruJUG (Lima, Peru) (see [Journey](#journey--episodes)).
+Previously presented at JCON (at IBM TechXchange, Atlanta), Brasil JUG (Recife), and PeruJUG (JConf Perú 2026, online) (see [Journey](#journey--episodes)).
 
 </details>
 
