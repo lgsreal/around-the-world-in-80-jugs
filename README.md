@@ -4,12 +4,12 @@
 
 **AI is a tool.** Engineers with strong fundamentals can guide it, review its output, and use it responsibly and effectively. Without those fundamentals, it is easy to ship code that fails in production. Start asking the right questions to properly guide AI.
 
-![JUGs visited](https://img.shields.io/badge/JUGs%20visited-17%20%2F%2080-orange?style=for-the-badge&logo=openjdk&logoColor=white)
+![JUGs visited](https://img.shields.io/badge/JUGs%20visited-18%20%2F%2080-orange?style=for-the-badge&logo=openjdk&logoColor=white)
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
 
-**Progress: 17 / 80 JUGs visited · 2 upcoming**
+**Progress: 18 / 80 JUGs visited · 1 upcoming**
 
-`█████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` 21%
+`█████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` 22%
 
 🌍 **Website:** [80jugs.thecommunity.dev](https://80jugs.thecommunity.dev/)
 
@@ -80,7 +80,7 @@ Also presented as *Refactoring in Java*, *Refactoring for the Future*, and *Myth
 
 > Refactoring isn’t just cleaning code — it’s preparing it for what’s next. In this session, Luiz Real shows how small refactoring steps can make your Java projects easier to maintain, ready for new features, and more enjoyable to work on. Real examples, simple techniques, and insights you can apply right away.
 
-Previously presented at Garden State JUG, Houston JUG, Chicago JUG, Java Noroeste JUG, São Paulo Java Meetup, Quarkus Club, Brasil JUG, SouJava Campinas, and SouJava Brasília (see [Journey](#journey--episodes)).
+Previously presented at Garden State JUG, Houston JUG, Chicago JUG, Java Noroeste JUG, São Paulo Java Meetup, Quarkus Club, Brasil JUG, SouJava Campinas, SouJava Brasília, and Naija JUG (online, with Professor Isidro) (see [Journey](#journey--episodes)).
 
 </details>
 
@@ -138,7 +138,7 @@ Previously presented at Java Noroeste JUG, Java Amazonas JUG, Chicago JUG (with 
 | 19 | October 28, 2026 | Tamilnadu JUG | India | Fundamentals | Professor Isidro | [Watch](https://www.youtube.com/watch?v=PyDT_ox-UJ4) | ✅ Completed |
 | 20 | October 29, 2026 | JCON (at IBM TechXchange) | Atlanta, USA | AI-First SDLC | — | [View](https://reg.tools.ibm.com/flow/ibm/techxchange26/sessioncatalog/page/sessioncatalog/session/1788904890904001K4Qj) | ✅ Completed |
 | 21 | November 28, 2026 | PeruJUG (JConf Perú 2026, livestream) | Online | AI-First SDLC | — | [View](https://www.jconfperu.com/) | ✅ Completed |
-| 22 | December 5, 2026 · 4 pm BRT / 8 pm WAT | Naija JUG (livestream) | Online | Fundamentals | Professor Isidro | [View](https://luma.com/so5rk409) | 📅 Scheduled |
+| 22 | December 5, 2026 · 4 pm BRT / 8 pm WAT | Naija JUG (livestream) | Online | Fundamentals | Professor Isidro | [View](https://luma.com/so5rk409) | ✅ Completed |
 | 23 | January 23, 2027 | Leitura Dev (Leitura Dev Encontros, at Oracle do Brasil) | São Paulo, Brazil | Fundamentals | Professor Isidro | [View](https://luma.com/giqoq552) | 📅 Scheduled |
 | 24 | TBA | *Your JUG here?* [Invite us](#for-jug-organizers) | TBA | TBA | TBA | — | 🔜 Open |
 
