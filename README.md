@@ -80,7 +80,7 @@ Also presented as *Refactoring in Java*, *Refactoring for the Future*, and *Myth
 
 > Refactoring isn’t just cleaning code — it’s preparing it for what’s next. In this session, Luiz Real shows how small refactoring steps can make your Java projects easier to maintain, ready for new features, and more enjoyable to work on. Real examples, simple techniques, and insights you can apply right away.
 
-Previously presented at Garden State JUG, Houston JUG, Chicago JUG, Java Noroeste JUG, São Paulo Java Meetup, Quarkus Club, Brasil JUG, SouJava Campinas, SouJava Brasília, and Naija JUG (online, with Professor Isidro) (see [Journey](#journey--episodes)).
+Previously presented at Garden State JUG, Houston JUG, Chicago JUG, Java Noroeste JUG, São Paulo Java Meetup, Quarkus Club, Brasil JUG, SouJava Campinas, and SouJava Brasília (see [Journey](#journey--episodes)).
 
 </details>
 
