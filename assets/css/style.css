@@ -155,8 +155,6 @@ blockquote { margin: 0 0 .8rem; padding: .2rem 0 .2rem 1rem; border-left: 3px so
 .filters { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: center; margin-bottom: 1.4rem; }
 .chip { font: .85rem var(--type); padding: .3rem .8rem; border: 1.5px solid var(--ink); background: transparent; color: var(--ink); border-radius: 999px; cursor: pointer; }
 .chip.is-active { background: var(--ink); color: var(--paper); }
-.chip[data-filter="people-first"] { color: var(--teal); border-color: var(--teal); }
-.chip[data-filter="people-first"].is-active { background: var(--teal); color: var(--paper); border-color: var(--teal); }
 .chip-upcoming { color: var(--plum); border: 1.5px dashed var(--plum); }
 .chip-upcoming.is-active { background: var(--plum); color: var(--paper); }
 /* Journey map */
