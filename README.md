@@ -89,11 +89,20 @@ Previously presented at Garden State JUG, Houston JUG, Chicago JUG, Java Noroest
 
 <br>
 
-Also presented as *People-First Software Engineering: 10x Your Team's Delivery with AI Agents*.
-
 > Writing code is only a small part of modern software development. In this talk, we will explore how an AI-First approach redefines the entire SDLC for Java applications, showing how developers can leverage AI at every stage of the process to increase productivity, quality, and delivery capabilities without compromising critical thinking or sound engineering practices.
 
-Previously presented at JCON (at IBM TechXchange, Atlanta), Brasil JUG (Recife), and PeruJUG (JConf Perú 2026, online) (see [Journey](#journey--episodes)).
+Previously presented at Brasil JUG (Recife) (see [Journey](#journey--episodes)).
+
+</details>
+
+<details>
+<summary><strong>People-First — <em>People-First Software Engineering: 10x Your Team's Delivery with AI Agents</em></strong></summary>
+
+<br>
+
+> AI adoption often starts with individuals, but real impact happens when knowledge and practices spread across the team. This session explores a People-First approach to using AI agents throughout the software development lifecycle. Learn how strong engineering fundamentals and context engineering help Java developers move beyond vibe coding and work more effectively with AI agents. Explore how harness engineering can turn those practices into a repeatable team capability, supporting AI adoption at scale and accelerating software delivery.
+
+Previously presented at JCON (at IBM TechXchange, Atlanta) and PeruJUG (JConf Perú 2026, online) (see [Journey](#journey--episodes)).
 
 </details>
 
@@ -136,8 +145,8 @@ Previously presented at Java Noroeste JUG, Java Amazonas JUG, Chicago JUG (with 
 | 17 | September 29, 2026 | Quarkus Club (at IBM) — shared talk | São Paulo, Brazil | Fundamentals | — | TBA | ✅ Completed |
 | 18 | October 26, 2026 | [Out of the Box Developer Podcast](https://outofthebox.dev) | Online | Fundamentals | Professor Isidro | [Watch](https://www.youtube.com/watch?v=ST61ZJUSLKY) | ✅ Completed |
 | 19 | October 28, 2026 | Tamilnadu JUG | India | Fundamentals | Professor Isidro | [Watch](https://www.youtube.com/watch?v=PyDT_ox-UJ4) | ✅ Completed |
-| 20 | October 29, 2026 | JCON (at IBM TechXchange) | Atlanta, USA | AI-First SDLC | — | [View](https://reg.tools.ibm.com/flow/ibm/techxchange26/sessioncatalog/page/sessioncatalog/session/1788904890904001K4Qj) | ✅ Completed |
-| 21 | November 28, 2026 | PeruJUG (JConf Perú 2026, livestream) | Online | AI-First SDLC | — | [View](https://www.jconfperu.com/) | ✅ Completed |
+| 20 | October 29, 2026 | JCON (at IBM TechXchange) | Atlanta, USA | People-First | — | [View](https://reg.tools.ibm.com/flow/ibm/techxchange26/sessioncatalog/page/sessioncatalog/session/1788904890904001K4Qj) | ✅ Completed |
+| 21 | November 28, 2026 | PeruJUG (JConf Perú 2026, livestream) | Online | People-First | — | [View](https://www.jconfperu.com/) | ✅ Completed |
 | 22 | December 5, 2026 · 4 pm BRT / 8 pm WAT | Naija JUG (livestream) | Online | Fundamentals | Professor Isidro | [View](https://luma.com/so5rk409) | ✅ Completed |
 | 23 | January 23, 2027 | Leitura Dev (Leitura Dev Encontros, at Oracle do Brasil) | São Paulo, Brazil | Fundamentals | Professor Isidro | [View](https://luma.com/giqoq552) | 📅 Scheduled |
 | 24 | TBA | *Your JUG here?* [Invite us](#for-jug-organizers) | TBA | TBA | TBA | — | 🔜 Open |
@@ -180,7 +189,7 @@ Would you like **Around the World in 80 JUGs** to stop at your Java User Group? 
 
 | Item | Details |
 |------|---------|
-| **Suggested talk** | *How to Become a Better Software Engineer in the Age of AI* — or one of the [other topics](#other-topics) (Refactoring, AI-First SDLC, Career) |
+| **Suggested talk** | *How to Become a Better Software Engineer in the Age of AI* — or one of the [other topics](#other-topics) (Refactoring, AI-First SDLC, People-First, Career) |
 | **Duration** | Flexible — suggested 45–60 minutes plus Q&A (adjustable to your meetup format) |
 | **Format** | Online talk or fireside chat, optionally with a guest co-speaker from the Java community |
 | **Streaming** | Your JUG's usual platform (e.g., Zoom, Google Meet, StreamYard, YouTube Live). Please send the link and a quick tech check slot by email in advance. Recording and publishing are welcome if your JUG allows it. |
