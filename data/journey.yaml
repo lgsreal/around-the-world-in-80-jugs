@@ -1,6 +1,6 @@
 # Every stop on the voyage. The site counts unique `jug` values with
 # `status: completed` for the "X / 80 JUGs visited" counter.
-# topic: fundamentals | refactoring | ai-first-sdlc | career (see data/talks.yaml)
+# topic: fundamentals | refactoring | ai-first-sdlc | people-first | career (see data/talks.yaml)
 # status: scheduled stops show as "Upcoming" (plum stamp, dashed map pin, separate
 # "N upcoming" count) and never count as visited. Switch to completed after the session.
 # time: optional free text shown on the stamp.
@@ -159,7 +159,7 @@ stops:
     jug: JCON
     venue: at IBM TechXchange
     location: Atlanta, USA
-    topic: ai-first-sdlc
+    topic: people-first
     title: "People-First Software Engineering: 10x Your Team's Delivery with AI Agents"
     link: https://reg.tools.ibm.com/flow/ibm/techxchange26/sessioncatalog/page/sessioncatalog/session/1788904890904001K4Qj
     status: completed
@@ -167,7 +167,7 @@ stops:
     jug: PeruJUG
     venue: JConf Perú 2026 · livestream
     location: Online
-    topic: ai-first-sdlc
+    topic: people-first
     title: "People-First Software Engineering: 10x Your Team's Delivery with AI Agents"
     link: https://www.jconfperu.com/
     status: completed

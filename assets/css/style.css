@@ -8,6 +8,7 @@
   --plum: #5b3a6e;
   --navy: #1f3a5f;
   --green: #2f5d3a;
+  --teal: #1e6b6b;
   --serif: "Lora", Georgia, "Times New Roman", serif;
   --display: "Playfair Display", Georgia, serif;
   --type: "Special Elite", "Courier New", monospace;
@@ -147,6 +148,7 @@ blockquote { margin: 0 0 .8rem; padding: .2rem 0 .2rem 1rem; border-left: 3px so
 .tag-fundamentals { color: var(--navy); }
 .tag-refactoring { color: var(--burgundy); }
 .tag-ai-first-sdlc { color: var(--green); }
+.tag-people-first { color: var(--teal); }
 .tag-career { color: var(--sepia); }
 
 /* Journey stamps */
@@ -167,6 +169,7 @@ blockquote { margin: 0 0 .8rem; padding: .2rem 0 .2rem 1rem; border-left: 3px so
 .pin { --c: var(--navy); cursor: pointer; outline: none; transition: opacity .25s; }
 .pin-refactoring { --c: var(--burgundy); }
 .pin-ai-first-sdlc { --c: var(--green); }
+.pin-people-first { --c: var(--teal); }
 .pin-career { --c: var(--sepia); }
 .pin-upcoming { --c: var(--plum); }
 .pin circle { fill: var(--c); stroke: #fbf3e1; stroke-width: 1.4; transition: r .15s; }
@@ -211,6 +214,7 @@ blockquote { margin: 0 0 .8rem; padding: .2rem 0 .2rem 1rem; border-left: 3px so
 .stamp[hidden] { display: none; }
 .stamp-refactoring { --c: var(--burgundy); }
 .stamp-ai-first-sdlc { --c: var(--green); }
+.stamp-people-first { --c: var(--teal); }
 .stamp-career { --c: var(--sepia); }
 .stamp.is-upcoming { --c: var(--plum); background: #fcf8fd; outline-color: #fcf8fd; }
 .stamp-open { --c: var(--brass); background: transparent; outline-color: var(--paper); }
