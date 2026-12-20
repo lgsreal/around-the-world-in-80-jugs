@@ -8,6 +8,7 @@ regions:
   - { name: North America, lat: 51, lon: -86, anchor: middle }
   - { name: India, lat: 30, lon: 80, anchor: middle }
   - { name: Africa, lat: 22, lon: 2, anchor: middle }
+  - { name: Europe, lat: 53, lon: 19, anchor: middle }
   - { name: Peru, lat: -14, lon: -84, anchor: end }
 
 ports:
@@ -33,3 +34,7 @@ ports:
   # Country centre; the JUG lists no single home city.
   - { jug: Naija JUG, city: "Nigeria", region: Africa, lat: 9.08, lon: 8.68, virtual: true }
   - { jug: PeruJUG, city: "Lima, Peru", region: Peru, lat: -12.09, lon: -77.06, virtual: true }
+  - { jug: JUG Tunisia, city: "Tunis, Tunisia", region: Africa, lat: 36.81, lon: 10.18, virtual: true }
+  # Nudged northeast of Atlanta so it doesn't sit under the JCON pin.
+  - { jug: AJUG, city: "Atlanta, USA", region: North America, lat: 34.5, lon: -80.5 }
+  - { jug: Java User Group Oberpfalz, city: "Cologne, Germany", region: Europe, lat: 50.94, lon: 6.96 }

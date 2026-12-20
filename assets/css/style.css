@@ -71,7 +71,7 @@ h1 .eighty { color: var(--burgundy); }
 
 /* Progress */
 .voyage { max-width: 32rem; margin: 1.8rem auto 1.4rem; }
-.voyage-count { font-family: var(--type); margin: 0 0 .9rem; font-size: 1.05rem; }
+.voyage-count { font-family: var(--type); margin: 0 0 2.6rem; font-size: 1.05rem; }
 .voyage-count .big { font-family: var(--display); font-size: 2.4rem; color: var(--burgundy); font-weight: 800; }
 .upcoming-count { color: var(--plum); }
 .track {
