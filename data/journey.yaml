@@ -181,6 +181,15 @@ stops:
     guests: [Professor Isidro]
     link: https://luma.com/so5rk409
     status: completed
+  - date: "2027-01-17"
+    jug: JUG Tunisia
+    venue: livestream
+    location: Online
+    topic: fundamentals
+    title: "How to Become a Better Software Engineer in the Age of AI"
+    guests: [Professor Isidro]
+    link: https://tunisia-jug-site.vercel.app/
+    status: scheduled
   - date: "2027-01-23"
     jug: Leitura Dev
     venue: Leitura Dev Encontros · at Oracle do Brasil
@@ -189,4 +198,21 @@ stops:
     title: "How to Become a Better Software Engineer in the Age of AI"
     guests: [Professor Isidro]
     link: https://luma.com/giqoq552
+    status: scheduled
+  - date: "2027-03-29"
+    jug: AJUG
+    venue: Devnexus 2027
+    location: Atlanta, USA
+    topic: people-first
+    title: "People-First Software Engineering: 10x Your Team's Delivery with AI Agents"
+    link: https://devnexus.com/events/people-first-software-engineering-10x-your-team-s-delivery-with-ai-agents
+    status: scheduled
+  - date: "2027-04-27"
+    jug: Java User Group Oberpfalz
+    venue: JCON Europe 2027
+    location: Cologne, Germany
+    topic: career
+    title: "Everything You Ever Wanted to Know about Running a JUG"
+    guests: [Bruno Souza]
+    link: https://schedule.jcon.one/2027/
     status: scheduled

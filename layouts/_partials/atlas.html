@@ -49,9 +49,12 @@
 
 {{- $regions := slice -}}
 {{- range hugo.Data.ports.regions -}}
-  {{- $r := .name }}{{ $n := 0 -}}
-  {{- range where $ports "region" $r }}{{ if where $stops "jug" .jug }}{{ $n = add $n 1 }}{{ end }}{{ end -}}
-  {{- $regions = $regions | append (slice (dict "name" $r "n" $n "lat" .lat "lon" .lon "anchor" .anchor)) -}}
+  {{- $r := .name }}{{ $n := 0 }}{{ $hasScheduled := false -}}
+  {{- range where $ports "region" $r -}}
+    {{- if where $stops "jug" .jug }}{{ $n = add $n 1 }}{{ end -}}
+    {{- if where $scheduled "jug" .jug }}{{ $hasScheduled = true }}{{ end -}}
+  {{- end -}}
+  {{- $regions = $regions | append (slice (dict "name" $r "n" $n "hasScheduled" $hasScheduled "lat" .lat "lon" .lon "anchor" .anchor)) -}}
 {{- end -}}
 {{- $wire := slice -}}
 {{- range $stops }}{{ if not (where $ports "jug" .jug) }}{{ $wire = $wire | append .jug }}{{ end }}{{ end -}}
@@ -107,7 +110,7 @@
       </g>
       {{- end }}
       <g class="lbl" aria-hidden="true">
-        {{- range $regions }}{{ if .n }}<text x="{{ mul (add .lon $lon0) $k }}" y="{{ mul (sub 90 .lat) $k }}" text-anchor="{{ .anchor | default "middle" }}">{{ upper .name }} · {{ .n }}</text>{{ end }}{{ end -}}
+        {{- range $regions }}{{ if or .n .hasScheduled }}<text x="{{ mul (add .lon $lon0) $k }}" y="{{ mul (sub 90 .lat) $k }}" text-anchor="{{ .anchor | default "middle" }}">{{ upper .name }} · {{ .n }}</text>{{ end }}{{ end -}}
       </g>
     </svg>
     <div class="tip" role="status" hidden></div>
